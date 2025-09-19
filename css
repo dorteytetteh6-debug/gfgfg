@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Position Properties Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .box {
+      width: 150px;
+      height: 100px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin: 20px;
+    }
+
+    /* Static */
+    .static {
+      background: gray;
+      position: static; /* default */
+    }
+
+    /* Relative */
+    .relative {
+      background: green;
+      position: relative;
+      top: 20px;
+      left: 30px;
+    }
+
+    /* Absolute */
+    .absolute-container {
+      position: relative; /* parent must be positioned */
+      border: 2px dashed black;
+      height: 200px;
+      margin: 20px 0;
+    }
+    .absolute {
+      background: blue;
+      position: absolute;
+      top: 50px;
+      right: 30px;
+    }
+
+    
